@@ -1,0 +1,169 @@
+.logo{
+        background-color: palevioletred;
+        border: solid 2px;
+        display:flex;
+        height:80px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo2{
+        width:100px;
+        height: 70px;
+        margin-left:200px;
+
+    }
+
+    .Icecream1{
+        display: flex;
+        justify-content: center;
+        flex-direction:column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        color:oklch(94.878% 0.00581 307.752);
+        background: url(./bgim.webp) no-repeat;
+        background-size: cover;
+        height:550px;
+        font-size: x-large;
+        transform: 0.3s;
+    }
+    
+    .Icecream1:hover{
+        transform:scale(1.08)
+    }
+     
+    button{
+        background-color: #f34d9b;
+        border-radius: 20px;
+        width: 90px;
+        height:30px;
+    }
+    
+    h1{
+        text-align: center;
+        color: hsl(0, 79%, 54%);
+    }
+    h3{
+        text-align: center;
+    }
+    .Mask{
+        display:flex;
+        flex-wrap: wrap;
+        text-align: center;
+        gap:100px;
+        margin-left: 20px;
+    }
+    .First{
+        background: white;
+        border-radius: 20px;
+        transform: transform 0.3s;
+    }
+    .First img{
+        border-radius: 20px;
+    }
+    .First img:hover{
+        transform:scale(1.08) ;
+    }
+    img{
+        height: 200px; 
+        width:250px;
+    }
+    .products{
+        display: flex;
+        flex-wrap: wrap;
+        padding:20px;
+        gap:75px;
+    }
+    .pro{
+        background: white;
+        width: 230px;
+        padding: 15px;
+        border-radius:20px;
+        text-align: center;
+
+    }
+    .pro img{
+        border-radius: 20px;
+        transition: transform 0.3s;
+    }
+    .pro img:hover{
+        transform:scale(1.08) ;
+
+    }
+    .Offers1{
+        display: flex;
+        flex-wrap: wrap;
+        gap:75px;
+        padding:20px;
+        justify-content:centre;
+    }
+    .card{
+        background: white;
+        width: 230px;
+        padding: 15px;
+        border-radius:20px;
+        text-align: center;
+    }
+
+    .card img{
+        width:100%;
+        border-radius:20px;
+        transition: transform 0.3s;
+    }
+    .card img:hover{
+        transform:scale(1.08);
+    }
+    
+    .Fresh{
+        display: flex;
+        background: white;
+        flex-wrap: wrap;
+        gap:75px;
+        padding:20px;
+        border-radius: 20px;
+    }
+    .Fresh h1{
+        color: black;
+    }
+    .second{
+        flex-grow: 3;
+        flex-basis: 25px;
+        width: 100%;
+        border-radius:20px;
+        border: solid 2px;
+        height:150px;
+        margin-left:25px;
+        margin-right:25px ;
+        text-align: center;
+    }
+    .a{
+        text-align: center;
+    }
+    .contact{
+        margin-left:100px;
+        padding-top:12px;
+
+    }
+    .input{
+        padding:12px;
+        margin-bottom:18px;
+        border-radius: 8px;
+    }
+    
+    .contact button{
+        width: 180px;
+        gap: 75px;
+    }
+    .visit{
+        margin-left: 150px;
+    }
+    .visit img{
+        width:25px;
+        height:25px;
+    }
+    .whole{
+        display:flex;
+        justify-content: center;
+        gap:40px;
+    }
+
